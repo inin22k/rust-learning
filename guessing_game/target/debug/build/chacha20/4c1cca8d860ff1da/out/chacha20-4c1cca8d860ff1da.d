@@ -1,0 +1,12 @@
+E:\workspace\rust\guessing_game\target\debug\build\chacha20/4c1cca8d860ff1da\out\chacha20-4c1cca8d860ff1da.d: C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\variants.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\soft.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\avx2.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\sse2.rs
+
+E:\workspace\rust\guessing_game\target\debug\build\chacha20/4c1cca8d860ff1da\out\libchacha20-4c1cca8d860ff1da.rmeta: C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\variants.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\soft.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\avx2.rs C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\sse2.rs
+
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\variants.rs:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends.rs:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\soft.rs:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\avx2.rs:
+C:\Users\A\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\sse2.rs:
